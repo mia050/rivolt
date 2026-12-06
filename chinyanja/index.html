@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chinyanja check · MIA Technology</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cardo:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B1230;--amber:#E3A53A;--gold:#8F6014;--paper:#FBF9F4;--ink:#1B2033;--mute:#5E6378;--line:#E3DDD0;--green:#2C6E47}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--paper);color:var(--ink);font-size:15px;line-height:1.5}
+header{background:var(--navy);color:#fff;padding:28px 20px 24px}
+header .k{font-size:12px;letter-spacing:.22em;color:var(--amber);font-weight:600;text-transform:uppercase}
+header h1{font-family:Cardo,serif;font-weight:400;font-size:32px;line-height:1.15;margin:8px 0 10px}
+header h1 em{color:var(--amber)}
+header p{color:rgba(255,255,255,.82);max-width:640px}
+header a{color:var(--amber)}
+main{max-width:760px;margin:0 auto;padding:18px 14px 140px}
+.how{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:16px}
+.how ol{padding-left:20px}.how li{margin:3px 0}
+.item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.item.ok{border-color:#B9DCC6}.item.ch{border-color:var(--amber)}
+.top{display:flex;gap:10px;align-items:baseline}
+.n{font-family:Cardo,serif;color:var(--gold);font-size:18px;min-width:26px}
+.c{font-size:12.5px;color:var(--mute)}
+.en{font-weight:600;margin-top:6px}
+.ny{font-family:Cardo,serif;font-size:20px;color:var(--navy);margin-top:2px}
+.lbl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-top:8px}
+.btns{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.btns button{font:inherit;font-size:14px;border-radius:20px;padding:7px 14px;border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--ink)}
+.btns button[aria-pressed=true].g{background:var(--green);border-color:var(--green);color:#fff}
+.btns button[aria-pressed=true].a{background:var(--navy);border-color:var(--navy);color:#fff}
+.btns button:focus-visible,textarea:focus-visible,input:focus-visible,.send button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+.fix{display:none;margin-top:10px}.item.ch .fix{display:block}
+.fix label{display:block;font-size:12.5px;color:var(--mute);margin:6px 0 3px}
+textarea,input[type=text]{width:100%;font:inherit;font-size:15px;border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:#fff;color:var(--ink)}
+textarea{min-height:44px;resize:vertical}
+.send{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 14px;box-shadow:0 -6px 18px rgba(11,18,48,.08)}
+.send .in{max-width:760px;margin:0 auto;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.send .st{font-size:13px;color:var(--mute);flex:1 1 180px}
+.send button{font:inherit;font-weight:600;font-size:14px;border-radius:22px;padding:10px 16px;border:none;cursor:pointer}
+.send .wa{background:var(--amber);color:var(--navy)}
+.send .cp{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.who{margin-top:6px}
+</style></head><body>
+<header><div class="k">MIA Technology · Language check</div>
+<h1>Chinyanja draft, <em>to be checked by a native speaker</em></h1>
+<p>These are new screens in a demonstration of an accounting firm's system. We wrote a Chinyanja version of each phrase, and we would be grateful if you could check it. Thank you for your help.</p>
+<p style="margin-top:8px">You can also see the phrases on screen: <a href="../demo/" target="_blank" rel="noopener">open the demonstration</a>, choose a person to log in, then pick Chinyanja at the top right.</p></header>
+<main>
+<div class="how"><b>How to check</b><ol><li>Read the English and our Chinyanja version.</li><li>Tap <b>Correct</b> if it reads well, or <b>Change</b> and type a better version.</li><li>At the bottom, write your name and tap <b>Send on WhatsApp</b>.</li></ol>
+<p style="margin-top:6px;font-size:13px;color:var(--mute)">Names of products and golf words (Scorecard, My Rivolt, yardage book, audit, PDF) stay in English on purpose. Your answers are saved on this phone until you send them.</p>
+<div class="who"><label for="who" style="font-size:12.5px;color:var(--mute)">Your name</label><input type="text" id="who" autocomplete="name"></div></div>
+<div id="list"></div>
+<noscript><p>Please turn on JavaScript to use this page.</p></noscript>
+</main>
+<div class="send"><div class="in"><span class="st" id="st" role="status"></span><button class="cp" id="cp" type="button">Copy</button><button class="wa" id="wa" type="button">Send on WhatsApp</button></div></div>
+<script>
+const D=[{"en": "The second round", "ny": "Gawo lachiwili", "c": "Menu item, and page name"}, {"en": "THE TEAM", "ny": "GULU", "c": "Menu section title, in capitals"}, {"en": "Team and tasks", "ny": "Gulu ndi nchito", "c": "Menu item"}, {"en": "Time", "ny": "Nthawi", "c": "Menu item"}, {"en": "Law and news", "ny": "Malamulo ndi nkhani", "c": "Menu item"}, {"en": "Audit files", "ny": "Mafayilo a audit", "c": "Menu item"}, {"en": "Partner reports", "ny": "Malipoti opita kwa ma partner", "c": "Menu item"}, {"en": "Updates", "ny": "Zatsopano", "c": "Small heading"}, {"en": "The team", "ny": "Gulu", "c": "Small heading"}, {"en": "Overdue", "ny": "Zachedwa", "c": "Column title: tasks that are late"}, {"en": "This week", "ny": "Sabata ino", "c": "Column title"}, {"en": "Today", "ny": "Lelo", "c": "Column title"}, {"en": "Engagements", "ny": "Nchito za audit", "c": "Small heading: the audit jobs for clients"}, {"en": "Built on", "ny": "Maziko a zigawo zatsopano", "c": "Small heading: the parts the new ones are built on"}, {"en": "New in this round", "ny": "Zatsopano m'gawo lino", "c": "Small heading"}, {"en": "New", "ny": "Gawo latsopano", "c": "Small label on a card"}, {"en": "Core", "ny": "Maziko", "c": "Small label on a card: a basic part of the system"}, {"en": "Confirm my week", "ny": "Tsimikizani maola anga a sabata ino", "c": "Button: a staff member confirms the hours they worked this week"}, {"en": "Send to both partners", "ny": "Tumizani kwa ma partner onse awili", "c": "Button"}, {"en": "Download PDF", "ny": "Tsitsani PDF", "c": "Button"}, {"en": "Clear", "ny": "Chongani kuti yathetsedwa", "c": "Button: mark a review note as cleared (resolved)"}, {"en": "Sign off the audit file", "ny": "Sainani ndi kutseka fayilo ya audit", "c": "Button: the partner signs to close the file"}, {"en": "Draft a client alert", "ny": "Konzani uthenga wodziwitsa makasitomala", "c": "Button: write a message to clients about a new law"}, {"en": "Reassign a task", "ny": "Pelekani nchito imeneyi kwa wina", "c": "Button: give a task to another person"}, {"en": "See the team ›", "ny": "Onani gulu ›", "c": "Link"}, {"en": "Law and news ›", "ny": "Malamulo ndi nkhani ›", "c": "Link"}, {"en": "Audit files ›", "ny": "Mafayilo a audit ›", "c": "Link"}, {"en": "Team and tasks ›", "ny": "Gulu ndi nchito ›", "c": "Link"}, {"en": "Monday digest for the team", "ny": "Chidule cha Lolemba chopita kwa gulu", "c": "Title: a weekly summary sent every Monday"}, {"en": "Open tasks", "ny": "Nchito zosamalizidwa", "c": "Title: tasks not finished yet"}, {"en": "Due this week", "ny": "Nchito zoyenela kumalizidwa sabata ino", "c": "Title: tasks that must be done this week"}, {"en": "The second round · what is new", "ny": "Gawo lachiwili · zatsopano", "c": "Small heading above the page title"}, {"en": "Nine new parts.", "ny": "Zigawo zatsopano zisanu ndi zinayi.", "c": "Page title, first half. The full title reads: Nine new parts. One practice."}, {"en": "One practice.", "ny": "Kampani imodzi.", "c": "Page title, second half (practice = the accounting firm)"}, {"en": "New laws,", "ny": "Malamulo atsopano,", "c": "Page title, first half. Full title: New laws, read for every client."}, {"en": "read for every client.", "ny": "timafotokoza mmene amakhudzila kasitomala aliyense.", "c": "Page title, second half"}, {"en": "Every audit file,", "ny": "Fayilo iliyonse ya audit,", "c": "Page title, first half. Full title: Every audit file, reviewed before it is signed."}, {"en": "reviewed before it is signed.", "ny": "imawunikidwa isanasainidwe.", "c": "Page title, second half"}, {"en": "Every task,", "ny": "Nchito iliyonse,", "c": "Page title, first half. Full title: Every task, and who is carrying it."}, {"en": "and who is carrying it.", "ny": "ndi amene akuigwira.", "c": "Page title, second half (who is doing it)"}, {"en": "Time,", "ny": "Nthawi,", "c": "Page title, first half. Full title: Time, captured from the work itself."}, {"en": "captured from the work itself.", "ny": "imalembedwa yokha pamene mukugwila nchito.", "c": "Page title, second half (recorded from the work, not typed by hand)"}, {"en": "The month,", "ny": "Mwezi,", "c": "Page title, first half. Full title: The month, on one page."}, {"en": "on one page.", "ny": "pa tsamba limodzi.", "c": "Page title, second half"}, {"en": "A firm of 22 users", "ny": "Anthu 22 ogwilitsa nchito pulogalamuyi pakampani", "c": "Small heading"}, {"en": "Two partners and twenty staff", "ny": "Ma partner awili ndi antchito makumi awili", "c": "Card title"}, {"en": "Real law, invented firm", "ny": "Malamulo enieni, kampani yopeka", "c": "Small heading: the laws are real, the firm and people are made up"}, {"en": "The law updates are real", "ny": "Zatsopano za malamulo ndi zenizeni", "c": "Card title"}, {"en": "See the yardage book ›", "ny": "Onani yardage book ›", "c": "Link (yardage book is a golf word we keep in English)"}, {"en": "What changed in the law this month?", "ny": "Kodi n'chiyani chasintha m'malamulo mwezi uno?", "c": "A question the user types to the assistant"}, {"en": "Try: what changed in the law this month?", "ny": "Yesani kufunsa: Kodi n'chiyani chasintha m'malamulo mwezi uno?", "c": "Tip in the tour guide"}, {"en": "Visitors", "ny": "Alendo", "c": "Menu item: people who come to the office"}, {"en": "Every visitor,", "ny": "Mlendo aliyense,", "c": "Page title, first half. Full title: Every visitor, and what came of it."}, {"en": "and what came of it.", "ny": "ndi zotsatira zake.", "c": "Page title, second half (the result of the visit)"}, {"en": "Assign a task ›", "ny": "Patsani nchito ›", "c": "Button: give work to a staff member"}, {"en": "Also new in this round", "ny": "Zinanso zatsopano pa ulendo uno", "c": "Small heading"}, {"en": "Visitors and meetings", "ny": "Alendo ndi misonkhano", "c": "Card title"}, {"en": "Log and tell them ›", "ny": "Lembani ndi kuwauza ›", "c": "Button at reception: record the visitor and tell the person they came to see"}, {"en": "Write up the meeting", "ny": "Lembani zomwe zinakambidwa ku msonkhano", "c": "Small heading: write what the meeting was about"}];
+const KEY="mia-ny-check-v1";
+let S={};try{S=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){S={}}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const list=document.getElementById("list");
+list.innerHTML=D.map((d,i)=>`<div class="item" id="it${i}"><div class="top"><span class="n">${i+1}</span><span class="c">${esc(d.c)}</span></div>
+<div class="lbl">English</div><div class="en">${esc(d.en)}</div>
+<div class="lbl">Our Chinyanja</div><div class="ny" lang="ny">${esc(d.ny)}</div>
+<div class="btns"><button type="button" class="g" data-i="${i}" data-v="ok" aria-pressed="false">Correct</button><button type="button" class="a" data-i="${i}" data-v="ch" aria-pressed="false">Change</button></div>
+<div class="fix"><label for="fx${i}">Better Chinyanja</label><textarea id="fx${i}" data-i="${i}" data-f="fix" lang="ny"></textarea><label for="nt${i}">Note (optional)</label><input type="text" id="nt${i}" data-i="${i}" data-f="note"></div></div>`).join("");
+function paint(){D.forEach((d,i)=>{const s=S[i]||{},el=document.getElementById("it"+i);el.className="item"+(s.v==="ok"?" ok":s.v==="ch"?" ch":"");
+ el.querySelectorAll(".btns button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.v===s.v)));
+ const f=document.getElementById("fx"+i),n=document.getElementById("nt"+i);if(document.activeElement!==f)f.value=s.fix||"";if(document.activeElement!==n)n.value=s.note||"";});
+ const ok=D.filter((d,i)=>(S[i]||{}).v==="ok").length,ch=D.filter((d,i)=>(S[i]||{}).v==="ch").length;
+ document.getElementById("st").textContent=`${ok} correct · ${ch} to change · ${D.length-ok-ch} not checked yet`;}
+list.addEventListener("click",e=>{const b=e.target.closest("button[data-v]");if(!b)return;const i=+b.dataset.i;S[i]=Object.assign({},S[i],{v:b.dataset.v});save();paint();if(b.dataset.v==="ch")document.getElementById("fx"+i).focus();});
+list.addEventListener("input",e=>{const t=e.target;if(!t.dataset.f)return;const i=+t.dataset.i;S[i]=Object.assign({v:"ch"},S[i],{[t.dataset.f]:t.value});save();paint();});
+const who=document.getElementById("who");try{who.value=localStorage.getItem(KEY+"-who")||""}catch(e){}
+who.addEventListener("input",()=>{try{localStorage.setItem(KEY+"-who",who.value)}catch(e){}});
+function text(){const ch=[],un=[];let ok=0;D.forEach((d,i)=>{const s=S[i]||{};if(s.v==="ok")ok++;else if(s.v==="ch")ch.push(`#${i+1} ${d.en}\nOurs: ${d.ny}\nBetter: ${s.fix||"(empty)"}${s.note?"\nNote: "+s.note:""}`);else un.push(i+1);});
+ let t=`Chinyanja check${who.value.trim()?" from "+who.value.trim():""}\nCorrect as written: ${ok} of ${D.length}\n`;
+ if(ch.length)t+=`\nTo change (${ch.length}):\n\n`+ch.join("\n\n")+"\n";
+ if(un.length)t+=`\nNot checked: ${un.join(", ")}\n`;return t;}
+document.getElementById("wa").onclick=()=>{window.open("https://wa.me/972509591299?text="+encodeURIComponent(text()),"_blank","noopener");};
+document.getElementById("cp").onclick=async()=>{const st=document.getElementById("st");try{await navigator.clipboard.writeText(text());st.textContent="Copied. Paste it into a message to Moshe.";}catch(e){st.textContent="Copy did not work here. Please use Send on WhatsApp.";}};
+paint();
+</script></body></html>

@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rivolt · Course setup</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Everything we need to tee off on 4 January: the questions, four Excel lists and one shared Drive folder.">
+<meta property="og:title" content="Rivolt · Course setup">
+<meta property="og:description" content="Everything we need to tee off on 4 January: the questions, four Excel lists and one shared Drive folder.">
+<meta property="og:image" content="https://mia050.github.io/rivolt/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B1230">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cardo:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--navy:#0B1230;--navy2:#17214B;--amber:#E3A53A;--amber2:#F3D9A6;--amber3:#FBF1DC;--gold:#8A5B0E;--paper:#F7F5F0;--ink:#1B2033;--mute:#5E6479;--line:#E4DED1;--red:#A33A2A}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--navy)}
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden;padding:clamp(34px,6vw,72px) max(6vw,18px) clamp(40px,6vw,64px)}
+.hero svg.ct{position:absolute;right:-90px;top:-70px;width:min(560px,95vw);height:auto}
+.hero .in{position:relative;max-width:660px}
+.brand{font-weight:700;letter-spacing:.42em;font-size:13px;color:rgba(255,255,255,.65)}
+h1{font-family:Cardo,Georgia,serif;font-weight:400;font-size:clamp(42px,8vw,60px);line-height:1.04;margin:14px 0 8px}
+.lede{font-family:Cardo,Georgia,serif;font-style:italic;color:var(--amber);font-size:clamp(19px,3.6vw,23px);margin:0 0 18px}
+.hero p.body{color:rgba(255,255,255,.84);max-width:600px;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.meta span{border:1px solid rgba(255,255,255,.24);border-radius:20px;padding:5px 12px;font-size:13px;color:rgba(255,255,255,.82)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(247,245,240,.97);border-bottom:1px solid var(--line);padding:9px max(5vw,16px)}
+.bar .in{max-width:780px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.track{flex:1;height:8px;border-radius:8px;background:#E9E3D6;overflow:hidden}
+.track i{display:block;height:100%;width:0;background:var(--amber);transition:width .25s}
+.bar .lbl{font-size:13px;font-weight:600;color:var(--navy);white-space:nowrap}
+.bar select{font:inherit;font-size:14px;min-height:40px;border:1.5px solid var(--line);border-radius:10px;padding:0 8px;background:#fff;color:var(--ink);max-width:46vw}
+main{max-width:780px;margin:0 auto;padding:8px max(5vw,16px) 60px}
+.part{margin-top:34px}
+.part > .k{font-weight:700;font-size:12.5px;letter-spacing:.14em;color:var(--gold);text-transform:uppercase}
+.part > h2{font-family:Cardo,Georgia,serif;font-weight:400;font-size:clamp(28px,5vw,36px);line-height:1.1;color:var(--navy);margin:4px 0 10px}
+.part > p{margin:0 0 12px;max-width:680px}
+.steps{list-style:none;margin:16px 0 0;padding:0;border-left:2px solid var(--amber2)}
+.steps li{position:relative;padding:0 0 18px 26px}
+.steps li:last-child{padding-bottom:4px}
+.steps li b{display:block;color:var(--navy);font-size:17px}
+.steps li::before{content:attr(data-n);position:absolute;left:-15px;top:-2px;width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;font:600 14px/28px Inter,sans-serif;text-align:center}
+.note{background:var(--amber3);border-radius:12px;padding:14px 16px;margin-top:14px;font-size:15px}
+.note b{color:var(--gold)}
+table.who{width:100%;border-collapse:collapse;margin-top:12px;font-size:15px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+table.who th{background:var(--navy);color:#fff;text-align:left;font-weight:600;padding:10px 12px;font-size:13.5px}
+table.who td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top}
+.files{margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:14px}
+.file{display:grid;grid-template-columns:44px 1fr auto;gap:14px;align-items:center;padding:14px 16px;border-top:1px solid var(--line)}
+.file:first-child{border-top:none}
+.xl{width:44px;height:52px;border-radius:6px;background:#1F6E43;color:#fff;font:700 13px/52px Inter,sans-serif;text-align:center;position:relative}
+.xl::after{content:"";position:absolute;right:0;top:0;border-style:solid;border-width:0 11px 11px 0;border-color:transparent var(--paper) #134a2c transparent}
+.file b{display:block;color:var(--navy)}
+.file span{display:block;font-size:14px;color:var(--mute)}
+.btn{font:inherit;font-weight:700;font-size:15.5px;min-height:46px;padding:11px 18px;border-radius:12px;border:none;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:background .15s}
+.btn.navy{background:var(--navy);color:#fff}
+.btn.navy:hover{background:var(--navy2)}
+.btn.line{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}
+.btn.amb{background:var(--amber);color:var(--navy)}
+.btn.amb:hover{background:#ECB24E}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45)}
+.btn[disabled]{opacity:.55;cursor:progress}
+.btn:focus-visible,.chips button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid rgba(227,165,58,.6);outline-offset:2px}
+.dlall{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+.msg{font-size:14px;color:var(--gold);min-height:20px}
+.msg.err{color:var(--red)}
+.tree{background:var(--navy);color:#E9ECF7;border-radius:14px;padding:18px 20px;font:14px/1.75 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-x:auto;margin-top:12px;white-space:pre}
+.tree .f{color:var(--amber)}
+.tree .c{color:#9AA2C4}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;margin-top:10px}
+summary{cursor:pointer;list-style:none;padding:14px 18px;font-weight:600;color:var(--navy);min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:400 24px/1 Cardo,serif;color:var(--gold)}
+details[open] summary::after{content:"–"}
+details .db{padding:0 18px 16px}
+details ol,details ul{margin:0;padding-left:22px}
+details li{margin:6px 0}
+code{background:var(--amber3);padding:1px 6px;border-radius:5px;font-size:14px}
+.share{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.share code{font-size:15px;padding:6px 10px}
+.hole{background:#fff;border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,28px);margin-top:16px;scroll-margin-top:70px}
+.hhead{display:flex;align-items:baseline;gap:12px}
+.hn{font-family:Cardo,Georgia,serif;font-size:34px;line-height:1;color:var(--amber)}
+.hole h3{font-family:Cardo,Georgia,serif;font-weight:400;font-size:clamp(24px,4vw,29px);line-height:1.12;margin:0;color:var(--navy)}
+.hole .why{color:var(--mute);margin:6px 0 4px;font-size:15px}
+.hole .for{display:inline-block;font-size:12.5px;font-weight:600;color:var(--gold);background:var(--amber3);border-radius:20px;padding:3px 10px;margin-top:4px}
+.q{margin-top:18px}
+.q > label,.q > .ql{display:block;font-weight:600;font-size:15.5px;margin-bottom:8px;color:var(--navy)}
+.q .hint{display:block;font-weight:400;color:var(--mute);font-size:13.5px;margin-top:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:inherit;font-size:15px;min-height:44px;padding:9px 15px;border-radius:24px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;transition:border-color .12s,background .12s}
+.chips button:hover{border-color:var(--amber)}
+.chips button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+input[type=text],input[type=url],textarea{width:100%;font:inherit;font-size:16px;border:1.5px solid var(--line);border-radius:12px;padding:11px 14px;background:#fff;color:var(--ink)}
+textarea{min-height:96px;resize:vertical}
+.who2{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-top:14px;display:grid;gap:12px;grid-template-columns:1fr 1fr}
+.small{font-size:13px;color:var(--mute)}
+.green{margin-top:26px;background:var(--navy);color:#fff;border-radius:18px;padding:clamp(22px,4vw,34px)}
+.green h2{font-family:Cardo,Georgia,serif;font-weight:400;font-size:clamp(28px,5vw,36px);margin:0 0 6px}
+.green p{color:rgba(255,255,255,.82);margin:0 0 16px;max-width:560px}
+.green label{display:block;font-weight:600;margin:4px 0 8px}
+.green input{border-color:rgba(255,255,255,.25)}
+.green .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.green .ok{color:var(--amber2);font-weight:600;min-height:22px;margin-top:12px}
+.green .fine{font-size:13px;color:rgba(255,255,255,.66);margin-top:12px}
+.green .fine a{color:var(--amber2)}
+.loadf{margin-top:10px;font-size:14px;color:var(--mute)}
+.loadf button{font:inherit;font-size:14px;background:none;border:none;color:var(--navy);text-decoration:underline;cursor:pointer;padding:6px 0;min-height:44px}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:10px 16px 40px}
+footer i{font-family:Cardo,Georgia,serif;font-size:17px;color:var(--navy)}
+@media(max-width:620px){.tree{font-size:12.5px;padding:16px 14px}.who2{grid-template-columns:1fr}.file{grid-template-columns:40px 1fr}.file .btn{grid-column:1/-1}.hero svg.ct{right:-170px;top:-40px;opacity:.55}table.who{font-size:14px}.bar .lbl{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+<svg class="ct" viewBox="0 0 200 200" aria-hidden="true" id="contours"></svg>
+<div class="in">
+<div class="brand">RIVOLT</div>
+<h1>Course setup</h1>
+<p class="lede">Everything we need to tee off on 4 January.</p>
+<p class="body">Mr Mulonda, thank you for choosing MIA Technology. This page holds everything Rivolt's team needs to prepare before we start: the questions, four Excel lists, and one shared Google Drive folder. With them we set up your people, and every client with their own file, so on day one The Rivolt Practice already knows your firm.</p>
+<div class="meta"><span>About 45 minutes for the questions</span><span>Saved on this device as you go</span><span>Shared only with MIA Technology</span></div>
+</div>
+</header>
+<nav class="bar" aria-label="Progress"><div class="in">
+<div class="track" aria-hidden="true"><i id="prog"></i></div>
+<span class="lbl" id="plbl">0 of 16 sections</span>
+<select id="jump" aria-label="Jump to a part of the page"></select>
+</div></nav>
+<main>
+
+<section class="part" id="how">
+<div class="k">Before you start</div>
+<h2>Three steps, then we take over</h2>
+<ol class="steps">
+<li data-n="1"><b>Answer the questions</b>Sixteen short sections. Different people can answer different sections, each on their own phone or computer, and each sends their own answers.</li>
+<li data-n="2"><b>Fill the four Excel lists and share one Drive folder</b>Your team, your clients, their deadlines and the work that is open today, together with each client's documents, in one Google Drive folder that you share with MIA.</li>
+<li data-n="3"><b>We set up the firm</b>MIA Technology creates every user and every client file in the system, with each client's documents in their own file, their deadlines and their open work. In Week 1 (4 to 8 January) you check it with us and we put right anything that is off.</li>
+</ol>
+<div class="note"><b>Timing.</b> Best done in the week after signing, and before Monday 4 January 2027. Start with the ten pilot clients. The rest of the clients can follow in batches during January.</div>
+<table class="who">
+<thead><tr><th>Part</th><th>Best person</th></tr></thead>
+<tbody>
+<tr><td>Sections 1 to 3 and 9 to 15</td><td>Managing Partner</td></tr>
+<tr><td>Sections 4 to 8 and 16, Excel lists 01 and 04, the Drive folder</td><td>Office manager or secretary</td></tr>
+<tr><td>Excel lists 02 and 03, each client's documents</td><td>Client managers, each for their own clients</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="part" id="excel">
+<div class="k">The Excel lists</div>
+<h2>Four lists, one row at a time</h2>
+<p>Each file opens with a short "How to fill" tab and an example row. Columns with a small arrow have a list to pick from. Leave a cell empty when you are not sure, and never type passwords into any file.</p>
+<div class="files" id="files"></div>
+<div class="dlall"><button class="btn line" type="button" id="dlall">Download all four lists</button><span class="msg" id="xlmsg" aria-live="polite"></span></div>
+</section>
+
+<section class="part" id="drive">
+<div class="k">Google Drive</div>
+<h2>One folder, shared with us</h2>
+<p>Use the firm's own Google account, not a staff member's personal one, so the folder always stays with Rivolt. Create this folder and the folders inside it with exactly these names:</p>
+<div class="tree" role="img" aria-label="Folder structure for Google Drive"><span class="f">Rivolt × MIA Setup</span>
+├─ <span class="f">00 Questionnaire</span>      <span class="c">the answers file from this page</span>
+├─ <span class="f">01 Firm</span>               <span class="c">logo, letterhead, engagement letter, price list</span>
+├─ <span class="f">02 Excel lists</span>        <span class="c">the four Excel files, filled in</span>
+├─ <span class="f">03 Templates and forms</span> <span class="c">KYC forms, checklists, working paper templates</span>
+├─ <span class="f">04 Clients</span>
+│   └─ <span class="f">RIV-0001 · Client name</span>
+│       ├─ 01 KYC and registration
+│       ├─ 02 Engagement and fees
+│       ├─ 03 Income tax and turnover tax
+│       ├─ 04 VAT
+│       ├─ 05 Payroll, PAYE, NAPSA, NHIMA
+│       ├─ 06 Financial statements and audit
+│       ├─ 07 ZRA letters and assessments
+│       └─ 08 Correspondence
+└─ <span class="f">05 Closed audit file</span>   <span class="c">one finished audit, names removed</span></div>
+
+<details open>
+<summary>On a computer</summary>
+<div class="db"><ol>
+<li>Open <a href="https://drive.google.com" target="_blank" rel="noopener">drive.google.com</a> and sign in with the firm's Google account.</li>
+<li>Click <b>New</b>, then <b>New folder</b>, and name it <code>Rivolt × MIA Setup</code>. Open it and create the folders above in the same way.</li>
+<li>In <code>04 Clients</code>, create one folder per client, named with the client code and name, for example <code>RIV-0001 · Example Trading Limited</code>, with the eight folders inside. Tip: build one client folder, then right-click it and choose <b>Make a copy</b> for the next client, and rename it.</li>
+<li>Drag files from your computer into the right folder, or click <b>New</b>, then <b>File upload</b> or <b>Folder upload</b>.</li>
+<li>Share the main folder (see below).</li>
+</ol></div>
+</details>
+<details>
+<summary>On a phone</summary>
+<div class="db"><ol>
+<li>Open the Google Drive app, signed in with the firm's account.</li>
+<li>Tap <b>+</b>, then <b>Folder</b>, to create each folder.</li>
+<li>Inside a folder, tap <b>+</b>, then <b>Upload</b> to add files from the phone.</li>
+<li>For paper documents, tap <b>+</b>, then <b>Scan</b>. Drive turns the photo into a clean PDF in that folder.</li>
+</ol></div>
+</details>
+<details>
+<summary>Sharing the folder with MIA Technology</summary>
+<div class="db"><ol>
+<li>Right-click <code>Rivolt × MIA Setup</code> (on a phone, tap the three dots next to it) and choose <b>Share</b>.</li>
+<li>Add this address as <b>Editor</b>, so we can mark each file as imported:</li>
+</ol>
+<div class="share"><code id="mail">9591299@gmail.com</code><button class="btn line" type="button" id="cpmail">Copy address</button></div>
+<ol start="3">
+<li>Leave <b>General access</b> on <b>Restricted</b>. Only the people you add can open the folder.</li>
+<li>Click <b>Copy link</b>, then <b>Send</b>. Paste the link at the end of this page.</li>
+</ol></div>
+</details>
+<details>
+<summary>What to put in each client's folder</summary>
+<div class="db"><ul>
+<li><b>KYC and registration:</b> NRC or passport of directors and owners, PACRA certificate and printout, TPIN certificate, VAT certificate, proof of address, list of beneficial owners.</li>
+<li><b>Engagement and fees:</b> the signed engagement letter and the agreed fee.</li>
+<li><b>Tax, VAT and payroll:</b> returns, payment receipts and acknowledgements for the current year and the two years before it.</li>
+<li><b>Financial statements and audit:</b> the last signed statements, the management letter and the trial balance.</li>
+<li><b>ZRA letters:</b> every open assessment, objection or audit letter, with Rivolt's replies.</li>
+<li>Name files so anyone can find them: <code>RIV-0001_VAT-return_2026-11.pdf</code>. Real files only, no zipped folders.</li>
+</ul></div>
+</details>
+<div class="note"><b>Keep it safe.</b> Never put passwords, PINs or one-time codes in Drive, in Excel or on this page. Logins for ZRA TaxOnline, NAPSA or banks are set up later, directly in the system, with each client's consent.</div>
+</section>
+
+<section class="part" id="qs">
+<div class="k">The questions</div>
+<h2>Sixteen sections</h2>
+<p>Every answer is saved on this device as you go, so you can stop and come back. Skip anything that does not apply. We will ask in Week 1.</p>
+<div class="who2">
+<div><label class="small" for="nm">Your name</label><input type="text" id="nm" autocomplete="name"></div>
+<div><label class="small" for="rl">Your role</label><input type="text" id="rl"></div>
+</div>
+<div id="holes"></div>
+</section>
+
+<section class="green" id="send">
+<h2>On the green</h2>
+<p>Paste the link to the shared Drive folder, then send your answers to Moshe and keep a copy in the folder <b>00 Questionnaire</b>.</p>
+<label for="drv">Link to the shared Drive folder</label>
+<input type="url" id="drv" placeholder="https://drive.google.com/drive/folders/..." inputmode="url">
+<div class="row">
+<a class="btn amb" id="wa" href="#" target="_blank" rel="noopener">Send to Moshe on WhatsApp</a>
+<button class="btn ghost" id="dla" type="button">Download my answers</button>
+<button class="btn ghost" id="cpa" type="button">Copy my answers</button>
+</div>
+<div class="ok" id="okmsg" aria-live="polite"></div>
+<p class="fine">If WhatsApp does not open, send the downloaded answers file to +972 50 959 1299 or to <a href="mailto:9591299@gmail.com">9591299@gmail.com</a>.</p>
+</section>
+<div class="loadf">Answering on another device? <button type="button" id="ldb">Load answers from a saved file</button><input type="file" id="ldf" accept=".txt,text/plain" hidden></div>
+</main>
+<footer><i>Set up once. Played every day.</i><br>The Rivolt Practice · prepared by MIA Technology for Rivolt Chartered Accountants · Confidential</footer>
+<script src="xl.js"></script>
+<script>
+{
+const S = [
+{t:"The firm", f:"Managing Partner", w:"The details that appear on every letter, invoice and screen.", q:[
+{id:"legal",l:"Legal name of the firm",x:"t",v:"Rivolt Chartered Accountants"},
+{id:"form",l:"Legal form",o:["Partnership","Private company","Sole practitioner","Other"]},
+{id:"regno",l:"Registration number (PACRA)",x:"t"},
+{id:"tpin",l:"Firm TPIN",x:"t"},
+{id:"vatno",l:"Firm VAT number, if registered",x:"t"},
+{id:"zica",l:"ZICA firm registration or practising certificate number",x:"t"},
+{id:"addr",l:"Physical address",x:"t"},
+{id:"phone",l:"Main office phone",x:"t"},
+{id:"mail",l:"Main email address",x:"t"},
+{id:"web",l:"Website or email domain, if any",x:"t"},
+{id:"hours",l:"Office hours",h:"For example: Monday to Friday, 08:00 to 17:00",x:"t"},
+{id:"offices",l:"Offices",o:["Woodlands only","Two offices","Three or more"]},
+{id:"branches",l:"If more than one office, where?",x:"t"}]},
+{t:"Brand and voice", f:"Managing Partner", w:"So everything your clients receive looks and sounds like Rivolt.", q:[
+{id:"logo",l:"Logo files (best as PNG or PDF) in 01 Firm",o:["Uploaded","Will upload","We need help with this"]},
+{id:"colours",l:"Brand colours",h:"Colour codes if you have them, or describe them",x:"t"},
+{id:"tone",l:"How Rivolt speaks to clients",o:["Formal","Warm and professional","Short and direct"]},
+{id:"emailsys",l:"Email the firm uses",o:["Gmail","Microsoft 365 or Outlook","Our own domain with another host","A mix"]},
+{id:"wanum",l:"Firm WhatsApp Business number for clients",h:"Leave empty if the firm does not have one yet",x:"t"},
+{id:"waperson",l:"Who answers clients on WhatsApp today?",x:"t"},
+{id:"letters",l:"Templates you want inside the system",m:1,o:["Engagement letter","Document request letter","Management letter","Fee note or invoice","Tax clearance request","Reminder letter","Year-end checklist"]}]},
+{t:"People and access", f:"Managing Partner", w:"Each person sees what their role needs, and nothing more. Fill Excel list 01 with every user.", q:[
+{id:"users",l:"How many people will sign in?",o:["Up to 10","11 to 20","21 to 35","More than 35"]},
+{id:"sponsor",l:"Partner who approves each phase of the project",x:"t",v:"Amukusana Mulonda"},
+{id:"lead",l:"Day-to-day contact for MIA during the project",h:"Name and phone",x:"t"},
+{id:"approve",l:"Who approves a return before it is filed?",h:"For example: the manager for monthly returns, a partner for annual returns",x:"a"},
+{id:"signoff",l:"Who signs audit opinions and financial statements?",x:"t"},
+{id:"seefees",l:"Who may see fees and the firm's money?",m:1,o:["Managing Partner","All partners","Managers","Office manager","Accounts staff"]},
+{id:"vip",l:"Are some clients visible only to named people?",o:["Yes","No"]},
+{id:"vipwho",l:"If yes, which clients and which people?",x:"a"}]},
+{t:"Your clients", f:"Office manager", w:"Every row in Excel list 02 becomes a client file in the system.", q:[
+{id:"nclients",l:"Active clients today",o:["Under 30","30 to 60","60 to 100","100 to 200","Over 200"]},
+{id:"codes",l:"Client codes",o:["We already use codes","No codes, please use RIV-0001 and on"]},
+{id:"codefmt",l:"If you use codes, what do they look like?",x:"t"},
+{id:"listnow",l:"Where is the client list today?",m:1,o:["Excel","Sage Pastel","QuickBooks","Xero","Paper files","Email contacts","Phones"]},
+{id:"ctypes",l:"Kinds of clients",m:1,o:["Individuals","Sole traders","Private companies","Public companies","NGOs and trusts","Churches and associations","Government and parastatals"]},
+{id:"which",l:"Which clients should we set up?",o:["Active only","Active and dormant","All, including past clients"]},
+{id:"order",l:"Order of setup",o:["The 10 pilot clients first, then the rest","All at once"]}]},
+{t:"Services and deadlines", f:"Office manager", w:"Excel list 03 turns these into a deadline calendar for every client.", q:[
+{id:"services",l:"Services Rivolt offers",m:1,o:["External audit","Monthly VAT","Payroll, PAYE, NAPSA, NHIMA","Provisional and annual income tax","Turnover tax","Annual accounts","Bookkeeping","Forensic reviews","Tax health checks","PACRA and company secretarial","Business advisory","Recruitment"]},
+{id:"taxes",l:"Taxes and returns the firm handles",m:1,o:["VAT","PAYE","NAPSA","NHIMA","Withholding tax","Turnover tax","Provisional income tax","Annual income tax","PACRA annual returns","Skills development levy","Property transfer tax","Mineral royalty","Customs and excise"]},
+{id:"cutoff",l:"By when must clients send their documents?",h:"For example: VAT documents by the 10th, payroll by the 5th",x:"a"},
+{id:"remind",l:"How should clients be reminded?",m:1,o:["WhatsApp","Email","SMS","In the My Rivolt app"]},
+{id:"days",l:"Start reminding clients how many days before?",o:["3 days","5 days","7 days","10 days"]}]},
+{t:"Open work", f:"Office manager", w:"Excel list 04: everything that is open today, so nothing is dropped on the way.", q:[
+{id:"open",l:"Open jobs right now, roughly",o:["Under 20","20 to 50","50 to 100","Over 100"]},
+{id:"zra",l:"Open ZRA letters, assessments or objections",o:["None","1 to 5","6 to 15","More than 15"]},
+{id:"trackers",l:"Where is open work tracked today?",m:1,o:["Excel","Whiteboard","Diary","WhatsApp groups","Email","In people's heads"]},
+{id:"urgent",l:"Anything urgent in January or February we should know about?",x:"a"}]},
+{t:"Client files and documents", f:"Office manager", w:"Each client's documents go into their own file in the system.", q:[
+{id:"where",l:"Where do client files live today?",m:1,o:["Paper files","Google Drive","OneDrive or SharePoint","Office server","Email","Staff laptops"]},
+{id:"back",l:"How far back should we bring documents in?",o:["Current year","Current year and the two before","Last five years","Everything"]},
+{id:"paper",l:"Paper files that need scanning",o:["None","Some","Most"]},
+{id:"uploader",l:"Who will upload the client documents?",x:"t"},
+{id:"sensitive",l:"Files that are very large or very sensitive",h:"We will agree a safe way to move them",x:"a"}]},
+{t:"New clients and KYC", f:"Office manager", w:"So every new client is taken on the same, complete way.", q:[
+{id:"kyc",l:"Documents you collect from a new client",m:1,o:["NRC or passport","PACRA certificate","TPIN certificate","VAT certificate","Proof of address","Beneficial owners","Board resolution","Bank reference"]},
+{id:"riskr",l:"Do you rate each client's risk?",o:["Yes","No","Sometimes"]},
+{id:"pep",l:"Do you check for politically exposed persons and sanctions?",o:["Always","Sometimes","Not yet"]},
+{id:"engage",l:"Engagement letter",o:["Yes, template uploaded","Yes, will upload","No formal letter"]},
+{id:"recheck",l:"How often is a client's KYC checked again?",o:["Every year","Every two years","When something changes","Not yet"]}]},
+{t:"How the work flows", f:"Managing Partner", w:"The system follows Rivolt's way of working, not the other way round.", q:[
+{id:"vatflow",l:"A VAT month, step by step",h:"From the client's documents to the filed return",x:"a"},
+{id:"auditflow",l:"An audit, step by step",h:"Planning, fieldwork, review, sign-off",x:"a"},
+{id:"levels",l:"Levels of review before work goes out",o:["One","Two","Three"]},
+{id:"visitor",l:"Visitor log: what to record",m:1,o:["Name","Company","Purpose","Person met","Time in and out","Meeting notes","Follow-up tasks"]},
+{id:"assign",l:"Who assigns the daily tasks?",x:"t"},
+{id:"reasons",l:"When a task runs late, the weekly reason is",o:["Written freely","Picked from a list","Both"]},
+{id:"auditrem",l:"Reminders to clients for missing audit documents",o:["Every 2 days","Twice a week","Weekly"]}]},
+{t:"Fees and payments", f:"Managing Partner", w:"How Rivolt bills its clients and gets paid.", q:[
+{id:"feemodel",l:"How fees are charged",m:1,o:["Fixed monthly","Fixed annual","Per job","Hourly","A mix"]},
+{id:"invoice",l:"Invoices are made in",m:1,o:["Sage Pastel","QuickBooks","Xero","Zoho Books","Excel or Word","By hand"]},
+{id:"paymeth",l:"How clients pay",m:1,o:["Bank transfer","Airtel Money","MTN MoMo","Zamtel Kwacha","Cash","Cheque"]},
+{id:"currency",l:"Currencies",o:["ZMW only","ZMW and USD"]},
+{id:"overdue",l:"Reminders for overdue fees",o:["Automatic after a set number of days","A partner approves each one","No reminders"]},
+{id:"overdays",l:"If automatic, after how many days?",o:["7","14","30","45"]}]},
+{t:"My Rivolt, the client app", f:"Managing Partner", w:"What your clients see is what they remember.", q:[
+{id:"appsee",l:"What clients can do in My Rivolt",m:1,o:["See deadlines and what is due","See documents requested","Upload documents","Approve returns","See invoices and statements","Message the firm","Download letters and certificates"]},
+{id:"langs",l:"Languages to switch on first",h:"Each client picks their own; Rivolt always works in English",m:1,o:["English","Chinyanja","Bemba","Tonga","Lozi","Chinese","Hindi","Arabic","French","Portuguese"]},
+{id:"pilot",l:"The 10 pilot clients",h:"Names or client codes, one per line",x:"a"},
+{id:"tell",l:"How clients hear about My Rivolt",o:["A letter from Rivolt","A WhatsApp message","Both"]}]},
+{t:"The caddies, your AI helpers", f:"Managing Partner", w:"Each caddie does a set job and a person approves its work.", q:[
+{id:"aifirst",l:"Jobs to hand to the caddies first",m:1,o:["Chasing missing documents","Deadline reminders","Reading bank statements","Drafting VAT working papers","Drafting client letters","Summarising ZRA letters","Meeting notes from the visitor log","The weekly partner report"]},
+{id:"aiapprove",l:"Always needs a person's approval",m:1,o:["Anything sent to a client","Anything filed","Fee changes","New client acceptance","Deleting anything"]},
+{id:"ainever",l:"Anything a caddie must never do",x:"a"}]},
+{t:"Partner reports", f:"Managing Partner", w:"One page that tells the partners where the firm stands.", q:[
+{id:"reps",l:"What the partners want to see",m:1,o:["Deadlines at risk","Work by person","Overdue fees","New clients","Fees against time per client","Open ZRA matters","Visitors and follow-ups"]},
+{id:"repwhen",l:"When",o:["Daily","Monday morning","Friday afternoon","Monthly"]},
+{id:"repway",l:"How",m:1,o:["In the system","Email PDF","WhatsApp summary"]}]},
+{t:"Training and go-live", f:"Managing Partner", w:"Everyone trained on real work, before the firm goes live.", q:[
+{id:"trainhow",l:"Training",o:["In person at Woodlands","Online","A mix"]},
+{id:"traindays",l:"Best days",m:1,o:["Monday","Tuesday","Wednesday","Thursday","Friday"]},
+{id:"traintime",l:"Best time",o:["Morning","After lunch","Late afternoon"]},
+{id:"leave",l:"Anyone on leave in January or February?",x:"a"},
+{id:"golive",l:"Go-live by Friday 26 February 2027",o:["Confirmed","We need to discuss"]},
+{id:"group",l:"Who should be in the project WhatsApp group?",h:"Names and numbers",x:"a"}]},
+{t:"Security and data protection", f:"Managing Partner", w:"Client data is protected under the Data Protection Act of 2021.", q:[
+{id:"odpc",l:"Registered with the Office of the Data Protection Commissioner?",o:["Yes","In progress","No","Not sure"]},
+{id:"devices",l:"Devices staff will use",m:1,o:["Office computers","Their own laptops","Their phones"]},
+{id:"twofa",l:"Two-step sign-in (a code on the phone)",o:["For everyone","Partners only","Let us discuss"]},
+{id:"leaver",l:"When someone leaves, who removes their access?",x:"t"},
+{id:"keep",l:"How long are client records kept?",o:["5 years","7 years","10 years","Other"]}]},
+{t:"Hand-off checklist", f:"Office manager", w:"Tick what is ready. What is not ready can follow.", q:[
+{id:"ready",l:"Ready in the shared Drive folder",m:1,o:["Drive folder shared with MIA","Excel 01 Team and users","Excel 02 Client master list","Excel 03 Deadlines and obligations","Excel 04 Open work","Logo and letterhead","Engagement letter template","Folders for the 10 pilot clients","Folders for all clients","Closed audit file, names removed"]},
+{id:"else",l:"Anything else we should know before we start?",x:"a"}]}
+];
+const KEY="rivolt-setup-v1";
+let A={};
+try{A=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(A))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+S.forEach(s=>s.q.forEach(q=>{if(q.v&&A[q.id]===undefined)A[q.id]=q.v}));
+
+document.getElementById("holes").innerHTML=S.map((s,i)=>`<section class="hole" id="s${i+1}"><div class="hhead"><span class="hn">${i+1}</span><h3>${s.t}</h3></div><p class="why">${s.w}</p><span class="for">Best answered by: ${s.f}</span>
+${s.q.map(q=>{const hint=q.h?`<span class="hint">${q.h}</span>`:"";
+if(q.x)return `<div class="q"><label for="q_${q.id}">${q.l}${hint}</label>${q.x==="a"?`<textarea id="q_${q.id}" data-id="${q.id}"></textarea>`:`<input type="text" id="q_${q.id}" data-id="${q.id}">`}</div>`;
+return `<div class="q"><span class="ql" id="l_${q.id}">${q.l}${q.m?`<span class="hint">Choose all that apply</span>`:""}${hint}</span><div class="chips" role="group" aria-labelledby="l_${q.id}">${q.o.map(o=>`<button type="button" data-q="${q.id}" data-m="${q.m?1:0}" data-v="${esc(o)}" aria-pressed="false">${o}</button>`).join("")}</div></div>`}).join("")}</section>`).join("");
+
+const jump=document.getElementById("jump");
+jump.innerHTML=`<option value="">Go to…</option><option value="how">How it works</option><option value="excel">Excel lists</option><option value="drive">Google Drive</option>`+S.map((s,i)=>`<option value="s${i+1}">${i+1}. ${s.t}</option>`).join("")+`<option value="send">Send your answers</option>`;
+jump.addEventListener("change",()=>{if(jump.value){document.getElementById(jump.value).scrollIntoView();jump.value=""}});
+
+const filled=v=>Array.isArray(v)?v.length>0:!!(v&&String(v).trim());
+function done(i){return S[i].q.some(q=>filled(A[q.id])&&A[q.id]!==q.v)}
+function compose(full){
+const nm=(A._nm||"").trim(),rl=(A._rl||"").trim();
+let out=`Rivolt · Course setup answers\nFrom: ${nm||"(name not given)"}${rl?", "+rl:""}\nDrive folder: ${(A._drv||"").trim()||"(not shared yet)"}\n`;
+S.forEach((s,i)=>{const lines=s.q.map(q=>{const v=A[q.id];const val=Array.isArray(v)?v.join(", "):(v||"").trim();return val?`• ${q.l}${/[?:]$/.test(q.l)?"":":"} ${val}`:""}).filter(Boolean);
+if(lines.length)out+=`\n${i+1}. ${s.t}\n`+lines.join("\n")+"\n"});
+if(full)out+=`\n----- data for loading, please keep -----\n${JSON.stringify(A)}\n`;
+return out.trim()+"\n";
+}
+function waText(){
+const full=compose(false);
+if(full.length<3800)return full;
+const n=S.filter((s,i)=>done(i)).length;
+return `Rivolt · Course setup\nFrom: ${(A._nm||"").trim()}\nDrive folder: ${(A._drv||"").trim()||"(not shared yet)"}\nI have answered ${n} of 16 sections. The full answers file is in the Drive folder 00 Questionnaire.`;
+}
+function draw(){
+const n=S.filter((s,i)=>done(i)).length;
+document.getElementById("prog").style.width=(n/16*100)+"%";
+document.getElementById("plbl").textContent=`${n} of 16 sections`;
+document.getElementById("wa").href="https://wa.me/972509591299?text="+encodeURIComponent(waText());
+}
+function sync(){
+document.querySelectorAll(".chips button").forEach(b=>{const v=A[b.dataset.q];const on=Array.isArray(v)?v.includes(b.dataset.v):v===b.dataset.v;b.setAttribute("aria-pressed",on?"true":"false")});
+document.querySelectorAll("[data-id]").forEach(el=>{const v=A[el.dataset.id];el.value=v==null?"":v});
+document.getElementById("nm").value=A._nm||"";document.getElementById("rl").value=A._rl||"";document.getElementById("drv").value=A._drv||"";
+}
+document.addEventListener("click",e=>{const b=e.target.closest(".chips button");if(!b)return;
+const id=b.dataset.q,v=b.dataset.v;
+if(+b.dataset.m){const arr=Array.isArray(A[id])?A[id]:[];const k=arr.indexOf(v);if(k>=0)arr.splice(k,1);else arr.push(v);A[id]=arr}
+else A[id]=A[id]===v?"":v;
+save();sync();draw()});
+document.addEventListener("input",e=>{const el=e.target;
+if(el.dataset&&el.dataset.id)A[el.dataset.id]=el.value;
+if(el.id==="nm")A._nm=el.value;if(el.id==="rl")A._rl=el.value;if(el.id==="drv")A._drv=el.value;
+save();draw()});
+
+const ok=document.getElementById("okmsg");
+function saveBlob(blob,name){const u=URL.createObjectURL(blob);const a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)}
+function fname(){const who=(A._nm||"answers").trim().replace(/[^A-Za-z0-9 ]+/g,"").replace(/\s+/g," ").slice(0,40)||"answers";return `Rivolt setup answers - ${who}.txt`}
+document.getElementById("dla").addEventListener("click",()=>{saveBlob(new Blob([compose(true)],{type:"text/plain;charset=utf-8"}),fname());ok.textContent="Saved. Upload this file to the folder 00 Questionnaire in the shared Drive folder."});
+document.getElementById("cpa").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(compose(false));ok.textContent="Copied. Paste it into WhatsApp or an email to Moshe."}catch(err){ok.textContent="Copying is blocked on this device. Please use Download my answers instead."}});
+document.getElementById("wa").addEventListener("click",()=>{ok.textContent=waText().length<compose(false).length?"WhatsApp is opening with a short note. Please also download your answers and put the file in 00 Questionnaire.":"WhatsApp is opening with your answers. Press send there to deliver them."});
+document.getElementById("cpmail").addEventListener("click",async e=>{try{await navigator.clipboard.writeText("9591299@gmail.com");e.target.textContent="Copied"}catch(err){e.target.textContent="Select and copy the address"}});
+
+const ldf=document.getElementById("ldf");
+document.getElementById("ldb").addEventListener("click",()=>ldf.click());
+ldf.addEventListener("change",async()=>{const f=ldf.files[0];if(!f)return;const txt=await f.text();const m=txt.split("----- data for loading, please keep -----")[1];
+try{const d=JSON.parse(m.trim());A=Object.assign({},A,d);save();sync();draw();ok.textContent="Answers loaded. You can carry on where you left off.";document.getElementById("qs").scrollIntoView()}
+catch(err){alert("This file could not be read. Please choose the answers file downloaded from this page.")}ldf.value=""});
+
+// Excel lists
+const X=window.RIVOLT_XL;
+const who={0:"Office manager",1:"Client managers",2:"Client managers",3:"Each team member, collected by the office manager"};
+document.getElementById("files").innerHTML=X.templates.map((t,i)=>`<div class="file"><div class="xl" aria-hidden="true">XLS</div><div><b>${t.file.replace(".xlsx","")}</b><span>${t.purpose}</span><span>Filled by: ${who[i]}</span></div><button class="btn navy" type="button" data-xl="${i}">Download Excel</button></div>`).join("");
+const xlmsg=document.getElementById("xlmsg");
+function makeXL(i){const t=X.templates[i];const a=document.createElement("a");a.href="files/"+encodeURIComponent(t.file);a.download=t.file;document.body.appendChild(a);a.click();a.remove();return Promise.resolve()}
+async function run(btn,list){const label=btn.textContent;btn.disabled=true;btn.textContent="Preparing…";xlmsg.className="msg";xlmsg.textContent="";
+try{for(const i of list){await makeXL(i);await new Promise(r=>setTimeout(r,500))}xlmsg.textContent=list.length>1?"All four lists are in your downloads.":"Downloaded. Check your downloads folder."}
+catch(err){xlmsg.className="msg err";xlmsg.textContent="The file could not be prepared. Check the internet connection and try again, or ask Moshe on WhatsApp to send the lists."}
+btn.disabled=false;btn.textContent=label}
+document.getElementById("files").addEventListener("click",e=>{const b=e.target.closest("[data-xl]");if(b)run(b,[+b.dataset.xl])});
+document.getElementById("dlall").addEventListener("click",e=>run(e.currentTarget,[0,1,2,3]));
+
+(function(){const s=document.getElementById("contours");let seed=7;const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+const harm=[2,3,4,5].map(k=>[k,(0.04+rnd()*0.06)/Math.pow(k,0.7),rnd()*6.283]);let p="";
+for(let i=0;i<15;i++){const r=9+i*6.2;let d="";for(let j=0;j<=180;j++){const t=j/180*2*Math.PI;let f=1;harm.forEach(([k,a,ph])=>f+=a*(1+i*0.05)*Math.sin(k*t+ph+i*0.07));const x=118+i*0.54+r*f*Math.cos(t),y=92+i*0.27+r*f*0.82*Math.sin(t);d+=(j?"L":"M")+x.toFixed(1)+","+y.toFixed(1)}
+p+=`<path d="${d}Z" fill="none" stroke="#E3A53A" stroke-width="0.55" opacity="${(0.6*(1-i/18.75)).toFixed(2)}"/>`}
+p+=`<line x1="118" y1="93" x2="118" y2="79" stroke="#E3A53A" stroke-width="0.7"/><path d="M118.3 79 L126 81.5 L118.3 84Z" fill="#E3A53A"/>`;s.innerHTML=p})();
+sync();draw();
+}
+</script>
+</body>
+</html>
